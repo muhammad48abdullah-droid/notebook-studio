@@ -1,5 +1,7 @@
 import streamlit as st
 from dotenv import load_dotenv
+from gemini_assistant import NotebookAssistant
+from source_store import SourceStore
 
 from src.gemini_assistant import NotebookAssistant
 from src.source_store import SourceStore
