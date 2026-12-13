@@ -326,4 +326,4 @@ with tab1:
                     f'<div class="orange-cite">📌 <b>Matched Citations</b><br>{cite_lines}</div>',
                     unsafe_allow_html=True,
                 )
-            st.markdown("</div>", unsafe_allow_html
+            st.markdown("</div>", unsafe_allow_html=True)
