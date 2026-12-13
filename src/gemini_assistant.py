@@ -13,10 +13,10 @@ Rules:
 
 
 class NotebookAssistant:
-    def __init__(self, model: str = "gemini-2.5-flash"):
+    def __init__(self, model: str = "gemini-3.5-flash-lite"):
         api_key = os.getenv("GEMINI_API_KEY")
         if not api_key:
-            raise ValueError("GEMINI_API_KEY سیٹ نہیں ہے۔ براہ کرم .env یا Secrets میں شامل کریں۔")
+            raise ValueError("GEMINI_API_KEY is not set. Please add it to .env or Streamlit Secrets.")
         self.client = genai.Client(api_key=api_key)
         self.model = model
 
